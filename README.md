@@ -1,5 +1,4 @@
-# Smart-Library-Management-System
-A C++ librarya# Smart Library Management System
+# Smart Library Management System
 
 A console-based C++ project for managing library books, members, borrowing, returns, and fines.
 
